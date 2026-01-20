@@ -1,0 +1,14 @@
+:root {
+    --primary: rgb(109, 81, 251);
+    --dark: rgb(153, 153, 153);
+    --dark-about: rgb(31, 31, 31);
+    --background-main: #000;
+    --border-color-card: rgb(38, 38, 38);
+    --light: rgb(250, 250, 250);
+    --light-hover: rgb(250, 250, 250,0.8);
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: Georgia, serif;
+    --font-mono: Menlo, monospace;
+    --font-space: 'Space Grotesk light',system-ui, sans-serif;
+    --technical-skill-background: rgba(38, 38, 38, 0.5);    
+}
