@@ -1,1 +1,1 @@
-# Personalised-Portfolio
+“A responsive personal portfolio website showcasing skills, projects, and contact info. Built with HTML5, CSS3, and JavaScript, featuring semantic structure, CSS Grid/Flexbox layouts, accessible navigation, interactive contact form, and smooth hover animations for an engaging user experience.”
